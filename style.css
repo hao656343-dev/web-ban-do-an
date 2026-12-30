@@ -1,0 +1,65 @@
+
+  /* Chung */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+  }
+  
+  /* 1. Header */
+  .header-bg {
+    background-color: #1e3a8a;
+    color: white;
+  }
+  
+  .logo-img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+  }
+  
+  .ten-web {
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+  
+  .slogan {
+    font-size: 14px;
+    color: #dbeafe;
+  }
+  
+  .header-img {
+    width: 150px;
+    height: 70px;
+    object-fit: cover;
+  }
+  
+  /* 3. Carousel */
+  .slide-img {
+    height: 200x;
+    object-fit: cover;
+  }
+  
+  /* 4. Card */
+  .tieu-de {
+    border-left: 5px solid #1e3a8a;
+    padding-left: 10px;
+    font-weight: bold;
+  }
+  
+  .card-img {
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  /* 5. Nội dung khác */
+  .noi-dung-khac {
+    background-color: #e0f2fe;
+    border: 1px solid #bae6fd;
+  }
+  
+  /* 6. Footer */
+  .footer-bg {
+    background-color: #1f2937;
+  }
+  
